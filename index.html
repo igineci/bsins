@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0a0d13" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0d13" media="(prefers-color-scheme: dark)" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script>
+      // Runs before first paint: marks JS as available and applies the saved theme (no flash).
+      (function () {
+        var r = document.documentElement;
+        r.classList.add('js');
+        try {
+          var t = localStorage.getItem('theme');
+          if (t === 'light' || t === 'dark') r.dataset.theme = t;
+        } catch (e) {}
+        // Desktop frame is a fixed 1200×860 design, zoomed to fit the screen (16px margin).
+        var fit = function () {
+          var s = Math.min((window.innerWidth - 32) / 1200, (window.innerHeight - 32) / 860);
+          r.style.setProperty('--frame-scale', String(Math.max(s, 0.5)));
+        };
+        fit();
+        window.addEventListener('resize', fit);
+      })();
+    </script>
+    <!--app-head-->
+  </head>
+  <body>
+    <div id="root"><!--app-html--></div>
+    <script type="module" src="/src/entry-client.tsx"></script>
+  </body>
+</html>

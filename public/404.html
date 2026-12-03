@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>404 | BS INS</title>
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+<style>
+  :root { --bg:#f2f6f9; --text:#0c2742; --muted:#48607a; --accent:#0c2742; --line:rgba(12,39,66,.18); color-scheme:light dark; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0d141a; --text:#ede8df; --muted:#98abba; --line:rgba(237,232,223,.2); } }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; display:grid; place-items:center; padding:24px; background:var(--bg); color:var(--text);
+         font:17px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif; text-align:center; }
+  .n { font:500 clamp(6rem,20vw,10rem)/1 Georgia,'Times New Roman',serif; letter-spacing:-.04em; margin:0; }
+  .rule { width:72px; height:2px; background:var(--accent); margin:20px auto 28px; }
+  p { margin:6px 0; color:var(--muted); }
+  nav { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:32px; }
+  a { color:var(--text); text-decoration:none; border:1px solid var(--line); padding:12px 22px; border-radius:4px; font-weight:600; font-size:.9rem; }
+  a:hover { border-color:var(--accent); }
+</style>
+</head>
+<body>
+  <main>
+    <h1 class="n">404</h1>
+    <div class="rule"></div>
+    <p>Stranica nije pronađena.</p>
+    <p lang="en">Page not found.</p>
+    <p lang="ru">Страница не найдена.</p>
+    <nav>
+      <a href="/">Početna</a>
+      <a href="/en" lang="en">Home</a>
+      <a href="/ru" lang="ru">Главная</a>
+    </nav>
+  </main>
+</body>
+</html>
