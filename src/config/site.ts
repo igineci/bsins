@@ -61,6 +61,7 @@ export const site = {
     'Grawe',
     'Sava',
     'Milenijum',
+    'Globos'
   ],
 
   /** Google Maps place; add Yandex / directories as they are created. */
